@@ -1,0 +1,13 @@
+FirstName,LastName,DisplayName,Department,JobTitle,ManagerDisplayName,PrimaryGroup
+Mira,Solace,Mira Solace,Human Resources,HR Manager,,SG-HR-Managers
+Jonah,Quill,Jonah Quill,Human Resources,HR Generalist,Mira Solace,SG-HR-Staff
+Lena,Voss,Lena Voss,Finance,Finance Manager,,SG-Finance-Managers
+Omar,Haddad,Omar Haddad,Finance,Finance Analyst,Lena Voss,SG-Finance-Staff
+Theo,Marchetti,Theo Marchetti,Sales,Sales Manager,,SG-Sales-Managers
+Ivy,Serrano,Ivy Serrano,Sales,Sales Representative,Theo Marchetti,SG-Sales-Staff
+Grace,Tallis,Grace Tallis,Support,Support Lead,,SG-Support-Leads
+Noah,Petrakis,Noah Petrakis,Support,Support Agent,Grace Tallis,SG-Support-Staff
+Sana,Iqbal,Sana Iqbal,Support,Support Agent,Grace Tallis,SG-Support-Staff
+Henry,Cobalt,Henry Cobalt,Operations,Operations Manager,,SG-Operations-Managers
+Victor,Lume,Victor Lume,Operations,Operations Coordinator,Henry Cobalt,SG-Operations-Staff
+Ruth,Aveline,Ruth Aveline,IT,IT Technician,,SG-IT-Staff
