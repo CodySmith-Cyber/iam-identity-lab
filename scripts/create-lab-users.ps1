@@ -130,9 +130,13 @@ foreach ($row in $users) {
     }
 
     try {
-        Update-MgUserManagerByRef -UserId $user.Id -BodyParameter @{
-            "@odata.id" = "https://graph.microsoft.com/v1.0/users/$($manager.Id)"
-        }
+        # Uses Invoke-MgGraphRequest directly: the Update-MgUserManagerByRef cmdlet lives in a
+        # submodule that is not always loaded, which caused "cmdlet not recognized" failures
+        # in the first live run (Dec 10, 2026). The raw Graph call only needs the core SDK.
+        Invoke-MgGraphRequest -Method PUT `
+            -Uri "https://graph.microsoft.com/v1.0/users/$($user.Id)/manager/`$ref" `
+            -Body (@{ "@odata.id" = "https://graph.microsoft.com/v1.0/users/$($manager.Id)" } | ConvertTo-Json) `
+            -ContentType "application/json"
         Write-Host "MANAGER SET: $($row.DisplayName) -> $($row.ManagerDisplayName)"
     }
     catch {
