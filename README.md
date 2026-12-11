@@ -53,13 +53,13 @@ flowchart TD
 
 ## Lab Phases & Status
 
-- [ ] **Phase 0** — Tenant & lab setup (licensing notes in the guide)
-- [ ] **Phase 1** — Fictional users & departments
-- [ ] **Phase 2** — Security groups & RBAC role assignments
-- [ ] **Phase 3** — MFA registration + Conditional Access (report-only → pilot)
-- [ ] **Phase 4** — Joiner / Mover / Leaver lifecycle exercise
-- [ ] **Phase 5** — Access review (P2 governance feature, or manual fallback)
-- [ ] **Phase 6** — Sign-in & audit log review
+- [x] **Phase 0** — Tenant & lab setup (licensing notes in the guide) — completed Dec 10, 2026 (Business Standard trial tenant, ends Jan 9, 2027; break-glass accounts created)
+- [x] **Phase 1** — Fictional users & departments — completed Dec 10, 2026 (12 users created by script, managers assigned, verified in Entra admin center)
+- [x] **Phase 2** — Security groups & RBAC role assignments — completed Dec 10, 2026 (groups created by script; Grace Tallis = Helpdesk Administrator, Ruth Aveline = User Administrator; staff negative-space check passed)
+- [x] **Phase 3** — MFA registration + Conditional Access (report-only → pilot) — completed Dec 10, 2026 (Entra ID P2 trial; CA-01 admins MFA, CA-02 pilot MFA, CA-03 block legacy auth, all On with break-glass exclusions; verified live: Ruth and Grace challenged for MFA, Ivy (non-pilot) password-only)
+- [x] **Phase 4** — Joiner / Mover / Leaver lifecycle exercise — completed Dec 10, 2026 (Sam Okafor: joined as Support Agent → promoted to Support Lead, old group removed, Helpdesk Admin granted, MFA triggered, admin-password-reset correctly refused → offboarded: sign-in blocked, sessions revoked, groups/roles stripped, sign-in failure verified; account left disabled to preserve the audit trail)
+- [x] **Phase 5** — Access review (P2 governance feature, or manual fallback) — completed Dec 10, 2026 (Entra ID Governance review of SG-Finance-Staff by Lena Voss: Omar Haddad approved; planted misfit Victor Lume denied with justification and removed automatically by auto-apply)
+- [x] **Phase 6** — Sign-in & audit log review — completed Dec 10, 2026 (see [log review summary](docs/log-review-summary.md): full Sam Okafor lifecycle traced in audit logs, report-only root cause documented, break-glass accounts confirmed at zero sign-ins)
 - [ ] **Phase 7 (optional)** — On-prem AD DS in a Windows Server evaluation VM
 
 Full step-by-step instructions: **[Lab Guide](docs/lab-guide.md)**
